@@ -636,13 +636,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="Maria Silva"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-pink-500 to-rose-600 flex items-center justify-center text-white font-bold text-xl">
+                      MS
+                    </div>
                     <div>
                       <h4 className="font-semibold">Maria Silva</h4>
                       <p className="text-sm text-muted-foreground">
@@ -668,13 +664,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="João Santos"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white font-bold text-xl">
+                      JS
+                    </div>
                     <div>
                       <h4 className="font-semibold">João Santos</h4>
                       <p className="text-sm text-muted-foreground">
@@ -701,13 +693,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="Dra. Ana Costa"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-purple-500 to-violet-600 flex items-center justify-center text-white font-bold text-xl">
+                      AC
+                    </div>
                     <div>
                       <h4 className="font-semibold">Dra. Ana Costa</h4>
                       <p className="text-sm text-muted-foreground">
@@ -733,13 +721,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="Carlos Oliveira"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center text-white font-bold text-xl">
+                      CO
+                    </div>
                     <div>
                       <h4 className="font-semibold">Carlos Oliveira</h4>
                       <p className="text-sm text-muted-foreground">
@@ -765,13 +749,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="Dra. Fernanda Lima"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-amber-500 to-orange-600 flex items-center justify-center text-white font-bold text-xl">
+                      FL
+                    </div>
                     <div>
                       <h4 className="font-semibold">Dra. Fernanda Lima</h4>
                       <p className="text-sm text-muted-foreground">Dentista</p>
@@ -795,13 +775,9 @@ export default function HomePage() {
               <Card className="border-0 shadow-lg hover:shadow-xl transition-shadow">
                 <CardContent className="p-6">
                   <div className="flex items-center space-x-4 mb-4">
-                    <Image
-                      src="/placeholder.svg?height=60&width=60"
-                      alt="Roberto Ferreira"
-                      width={60}
-                      height={60}
-                      className="rounded-full"
-                    />
+                    <div className="w-[60px] h-[60px] rounded-full bg-gradient-to-br from-red-500 to-rose-600 flex items-center justify-center text-white font-bold text-xl">
+                      RF
+                    </div>
                     <div>
                       <h4 className="font-semibold">Roberto Ferreira</h4>
                       <p className="text-sm text-muted-foreground">
