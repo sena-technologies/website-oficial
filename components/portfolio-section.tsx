@@ -85,6 +85,24 @@ const projects: Project[] = [
     gradient: "from-green-500 to-emerald-600"
   },
   {
+    id: "fitlife-academia",
+    title: "Site Institucional - FitLife Academia",
+    description: "Site moderno e dinâmico para academia com sistema de agendamento e modalidades",
+    category: "Sites Institucionais & Landing Pages",
+    technologies: ["Next.js", "TypeScript", "TailwindCSS", "ScrollReveal", "Vercel"],
+    features: [
+      "Design responsivo moderno",
+      "Animações suaves de scroll",
+      "Apresentação de modalidades",
+      "Sistema de agendamento",
+      "Planos e preços interativos"
+    ],
+    icon: <Users className="h-6 w-6" />,
+    gradient: "from-red-500 to-yellow-600",
+    demoUrl: "https://fitlife-academia.vercel.app/",
+    codeUrl: "https://github.com/sena-technologies/site-institucional-fitLife-academia"
+  },
+  {
     id: "sales-dashboard",
     title: "Sales Dashboard - Gestão de Vendas",
     description: "Painel profissional para gestão de vendas com relatórios e gráficos",
@@ -311,11 +329,11 @@ if (!mounted) {
                 </div>
                 
                 {/* Botões */}
-                <div className="flex space-x-2 pt-4">
+                <div className="flex space-x-3 pt-4">
                   {project.demoUrl ? (
                     <Button 
                       size="sm" 
-                      className={`flex-1 bg-gradient-to-r ${project.gradient} hover:opacity-90`}
+                      className={`flex-1 bg-gradient-to-r ${project.gradient} text-white font-medium shadow-lg transition-all duration-200 hover:opacity-90 hover:shadow-xl`}
                       onClick={() => window.open(project.demoUrl, '_blank')}
                     >
                       <ExternalLink className="h-4 w-4 mr-2" />
@@ -324,7 +342,7 @@ if (!mounted) {
                   ) : (
                     <Button 
                       size="sm" 
-                      className={`flex-1 bg-gradient-to-r ${project.gradient} hover:opacity-90`}
+                      className={`flex-1 bg-gradient-to-r ${project.gradient} text-white font-medium shadow-lg transition-all duration-200 hover:opacity-90 hover:shadow-xl`}
                       onClick={() => window.open(`#portfolio-${project.id}`, '_blank')}
                     >
                       <ExternalLink className="h-4 w-4 mr-2" />
@@ -335,7 +353,7 @@ if (!mounted) {
                     <Button 
                       size="sm" 
                       variant="outline" 
-                      className="flex-1"
+                      className={`flex-1 border-2 transition-all duration-200 hover:bg-gray-50/50 ${project.gradient.replace('from-', 'border-').split(' ')[0]}`}
                       onClick={() => window.open(project.codeUrl, '_blank')}
                     >
                       <Github className="h-4 w-4 mr-2" />
@@ -345,7 +363,7 @@ if (!mounted) {
                     <Button 
                       size="sm" 
                       variant="outline" 
-                      className="flex-1"
+                      className={`flex-1 border-2 transition-all duration-200 hover:bg-gray-50/50 ${project.gradient.replace('from-', 'border-').split(' ')[0]}`}
                       onClick={() => window.open(`https://github.com/sena-technologies/${project.id}`, '_blank')}
                     >
                       <Github className="h-4 w-4 mr-2" />
