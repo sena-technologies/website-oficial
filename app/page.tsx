@@ -422,7 +422,7 @@ export default function HomePage() {
                   className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-emerald-700 hover:to-green-700"
                 >
                   <Link
-                    href="https://wa.me/5547999999999?text=Olá,%20gostaria%20de%20saber%20se%20vocês%20atendem%20minha%20cidade."
+                    href="https://wa.me/5547992217503?text=Olá%2C%20vim%20pelo%20site%20da%20Sena%20Technologies%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20de%20criação%20de%20sites%20e%20aplicações."
                     target="_blank"
                     className="text-sm font-medium transition-colors flex items-center"
                   >
@@ -885,41 +885,36 @@ export default function HomePage() {
                       Entre em contato conosco
                     </h3>
                     <div className="space-y-6">
-                      <div className="flex items-center space-x-4">
+                      <Link
+                        href="mailto:contato@senatechnologies.com?subject=Contato através do site&body=Olá, vim pelo site da Sena Technologies e gostaria de saber mais sobre os serviços."
+                        className="flex items-center space-x-4 hover:bg-gray-50 p-3 rounded-lg transition-colors cursor-pointer"
+                      >
                         <div className="h-12 w-12 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
                           <Globe className="h-6 w-6 text-white" />
                         </div>
                         <div>
                           <h4 className="font-semibold">Email</h4>
-                          <p className="text-muted-foreground">
+                          <p className="text-muted-foreground hover:text-cyan-600 transition-colors">
                             contato@senatechnologies.com
                           </p>
                         </div>
-                      </div>
+                      </Link>
 
-                      <div className="flex items-center space-x-4">
-                        <div className="h-12 w-12 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
-                          <Smartphone className="h-6 w-6 text-white" />
-                        </div>
-                        <div>
-                          <h4 className="font-semibold">Telefone</h4>
-                          <p className="text-muted-foreground">
-                            (11) 9999-9999
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-center space-x-4">
-                        <div className="h-12 w-12 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center">
-                          <Users className="h-6 w-6 text-white" />
+                      <Link
+                        href="https://wa.me/5547992217503?text=Olá%2C%20vim%20pelo%20site%20da%20Sena%20Technologies%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20de%20criação%20de%20sites%20e%20aplicações."
+                        target="_blank"
+                        className="flex items-center space-x-4 hover:bg-gray-50 p-3 rounded-lg transition-colors cursor-pointer"
+                      >
+                        <div className="h-12 w-12 rounded-lg bg-gradient-to-br from-green-500 to-emerald-600 flex items-center justify-center">
+                          <MessageCircle className="h-6 w-6 text-white" />
                         </div>
                         <div>
                           <h4 className="font-semibold">WhatsApp</h4>
-                          <p className="text-muted-foreground">
-                            (11) 9999-9999
+                          <p className="text-muted-foreground hover:text-green-600 transition-colors">
+                            (47) 99221-7503
                           </p>
                         </div>
-                      </div>
+                      </Link>
                     </div>
                   </div>
 
@@ -1092,7 +1087,15 @@ export default function HomePage() {
               <h3 className="font-semibold mb-4">Contato</h3>
               <ul className="space-y-2 text-gray-400">
                 <li>contato@senatechnologies.com</li>
-                <li>(11) 9999-9999</li>
+                <li>
+                  <Link
+                    href="https://wa.me/5547992217503?text=Olá%2C%20vim%20pelo%20site%20da%20Sena%20Technologies%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20de%20criação%20de%20sites%20e%20aplicações."
+                    target="_blank"
+                    className="hover:text-white transition-colors"
+                  >
+                    WhatsApp: (47) 99221-7503
+                  </Link>
+                </li>
                 <li>Joinville, SC</li>
               </ul>
             </div>
@@ -1108,7 +1111,7 @@ export default function HomePage() {
               {/* Redes Sociais */}
               <div className="flex space-x-3">
                 <Link
-                  href="https://instagram.com/senatechnologies"
+                  href="https://www.instagram.com/sena.technologies/"
                   className="h-8 w-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center hover:from-blue-600 hover:to-purple-700 transition-all"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1116,7 +1119,7 @@ export default function HomePage() {
                   <Instagram className="h-4 w-4 text-white" />
                 </Link>
                 <Link
-                  href="https://facebook.com/senatechnologies"
+                  href="https://www.facebook.com/profile.php?id=61579112917588"
                   className="h-8 w-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center hover:from-blue-600 hover:to-purple-700 transition-all"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1124,7 +1127,7 @@ export default function HomePage() {
                   <Facebook className="h-4 w-4 text-white" />
                 </Link>
                 <Link
-                  href="https://linkedin.com/company/senatechnologies"
+                  href="https://linkedin.com/company/sena-technologies"
                   className="h-8 w-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center hover:from-blue-600 hover:to-purple-700 transition-all"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -1132,7 +1135,7 @@ export default function HomePage() {
                   <Linkedin className="h-4 w-4 text-white" />
                 </Link>
                 <Link
-                  href="https://github.com/senatechnologies"
+                  href="https://github.com/sena-technologies"
                   className="h-8 w-8 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center hover:from-blue-600 hover:to-purple-700 transition-all"
                   target="_blank"
                   rel="noopener noreferrer"

@@ -159,23 +159,9 @@ export default function ThankYouPage() {
                       trackingType="contact"
                       className="w-full justify-start h-12 bg-green-600 hover:bg-green-700"
                     >
-                      <Link href="https://wa.me/5511999999999" target="_blank">
+                      <Link href="https://wa.me/5547992217503?text=Olá%2C%20vim%20pelo%20site%20da%20Sena%20Technologies%20e%20gostaria%20de%20saber%20mais%20sobre%20os%20serviços%20de%20criação%20de%20sites%20e%20aplicações." target="_blank">
                         <MessageCircle className="mr-3 h-5 w-5" />
-                        WhatsApp: (11) 99999-9999
-                      </Link>
-                    </TrackedButton>
-
-                    <TrackedButton
-                      asChild
-                      variant="outline"
-                      trackingName="telefone"
-                      trackingLocation="thank_you_page"
-                      trackingType="contact"
-                      className="w-full justify-start h-12 bg-transparent"
-                    >
-                      <Link href="tel:+5511999999999">
-                        <Phone className="mr-3 h-5 w-5" />
-                        Telefone: (11) 99999-9999
+                        WhatsApp: (47) 99221-7503
                       </Link>
                     </TrackedButton>
 

@@ -17,6 +17,7 @@ interface Project {
   gradient: string
   demoUrl?: string
   codeUrl?: string
+  status?: 'online' | 'development'
 }
 
 const projects: Project[] = [
@@ -33,7 +34,8 @@ const projects: Project[] = [
       "SEO otimizado"
     ],
     icon: <Monitor className="h-6 w-6" />,
-    gradient: "from-orange-500 to-red-600"
+    gradient: "from-orange-500 to-red-600",
+    status: 'development'
   },
   {
     id: "advocacia-silva",
@@ -50,7 +52,8 @@ const projects: Project[] = [
     icon: <Users className="h-6 w-6" />,
     gradient: "from-blue-600 to-indigo-700",
     demoUrl: "https://site-institucional-silva-associados.vercel.app/",
-    codeUrl: "https://github.com/sena-technologies/site-institucional-silva-associados-adv"
+    codeUrl: "https://github.com/sena-technologies/site-institucional-silva-associados-adv",
+    status: 'online'
   },
   {
     id: "curso-beleza",
@@ -67,7 +70,8 @@ const projects: Project[] = [
     icon: <Monitor className="h-6 w-6" />,
     gradient: "from-pink-500 to-purple-600",
     demoUrl: "https://curso-auto-maquiagem.vercel.app/",
-    codeUrl: "https://github.com/sena-technologies/curso-auto-maquiagem"
+    codeUrl: "https://github.com/sena-technologies/curso-auto-maquiagem",
+    status: 'online'
   },
   {
     id: "agenda-facil",
@@ -82,7 +86,8 @@ const projects: Project[] = [
       "Painel administrativo"
     ],
     icon: <Calendar className="h-6 w-6" />,
-    gradient: "from-green-500 to-emerald-600"
+    gradient: "from-green-500 to-emerald-600",
+    status: 'development'
   },
   {
     id: "fitlife-academia",
@@ -100,7 +105,8 @@ const projects: Project[] = [
     icon: <Users className="h-6 w-6" />,
     gradient: "from-red-500 to-yellow-600",
     demoUrl: "https://fitlife-academia.vercel.app/",
-    codeUrl: "https://github.com/sena-technologies/site-institucional-fitLife-academia"
+    codeUrl: "https://github.com/sena-technologies/site-institucional-fitLife-academia",
+    status: 'online'
   },
   {
     id: "sales-dashboard",
@@ -115,7 +121,8 @@ const projects: Project[] = [
       "Design SaaS profissional"
     ],
     icon: <BarChart className="h-6 w-6" />,
-    gradient: "from-cyan-500 to-blue-600"
+    gradient: "from-cyan-500 to-blue-600",
+    status: 'development'
   },
   {
     id: "todoapp-pro",
@@ -130,7 +137,8 @@ const projects: Project[] = [
       "Interface intuitiva"
     ],
     icon: <CheckSquare className="h-6 w-6" />,
-    gradient: "from-violet-500 to-purple-600"
+    gradient: "from-violet-500 to-purple-600",
+    status: 'development'
   },
   {
     id: "elegance-gems",
@@ -145,7 +153,8 @@ const projects: Project[] = [
       "Cupons de desconto"
     ],
     icon: <ShoppingCart className="h-6 w-6" />,
-    gradient: "from-amber-500 to-orange-600"
+    gradient: "from-amber-500 to-orange-600",
+    status: 'development'
   },
   {
     id: "servicos-ja",
@@ -160,7 +169,8 @@ const projects: Project[] = [
       "Arquitetura escalável"
     ],
     icon: <Users className="h-6 w-6" />,
-    gradient: "from-teal-500 to-cyan-600"
+    gradient: "from-teal-500 to-cyan-600",
+    status: 'development'
   },
   {
     id: "smartbot",
@@ -175,7 +185,8 @@ const projects: Project[] = [
       "Interface WhatsApp-like"
     ],
     icon: <MessageSquare className="h-6 w-6" />,
-    gradient: "from-emerald-500 to-green-600"
+    gradient: "from-emerald-500 to-green-600",
+    status: 'development'
   },
   {
     id: "fincontrol",
@@ -190,7 +201,8 @@ const projects: Project[] = [
       "Design fintech moderno"
     ],
     icon: <CreditCard className="h-6 w-6" />,
-    gradient: "from-blue-500 to-indigo-600"
+    gradient: "from-blue-500 to-indigo-600",
+    status: 'development'
   }
 ]
 
@@ -287,15 +299,33 @@ if (!mounted) {
         {/* Grid de Projetos */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {filteredProjects.map((project) => (
-            <Card key={project.id} className="group hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden border-0 shadow-lg">
+            <Card key={project.id} className={`group hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden border-0 shadow-lg ${
+              project.status === 'development' ? 'opacity-75 border-gray-200' : ''
+            }`}>
               <CardHeader className="pb-4">
-                <div className="flex items-center space-x-3">
-                  <div className={`w-10 h-10 bg-gradient-to-r ${project.gradient} rounded-lg flex items-center justify-center text-white`}>
-                    {project.icon}
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center space-x-3">
+                    <div className={`w-10 h-10 ${
+                      project.status === 'development' 
+                        ? 'bg-gradient-to-r from-gray-400 to-gray-500' 
+                        : `bg-gradient-to-r ${project.gradient}`
+                    } rounded-lg flex items-center justify-center text-white`}>
+                      {project.icon}
+                    </div>
+                    <div className="flex-1">
+                      <CardTitle className="text-lg leading-tight">{project.title}</CardTitle>
+                    </div>
                   </div>
-                  <div className="flex-1">
-                    <CardTitle className="text-lg leading-tight">{project.title}</CardTitle>
-                  </div>
+                  {project.status === 'development' && (
+                    <Badge variant="outline" className="text-xs bg-orange-50 text-orange-600 border-orange-200">
+                      Em Desenvolvimento
+                    </Badge>
+                  )}
+                  {project.status === 'online' && (
+                    <Badge className="text-xs bg-green-100 text-green-700 border-green-200">
+                      Online
+                    </Badge>
+                  )}
                 </div>
               </CardHeader>
               
@@ -330,7 +360,16 @@ if (!mounted) {
                 
                 {/* Botões */}
                 <div className="flex space-x-3 pt-4">
-                  {project.demoUrl ? (
+                  {project.status === 'development' ? (
+                    <Button 
+                      size="sm" 
+                      disabled
+                      className="flex-1 bg-gray-300 text-gray-500 cursor-not-allowed"
+                    >
+                      <ExternalLink className="h-4 w-4 mr-2" />
+                      Em Breve
+                    </Button>
+                  ) : project.demoUrl ? (
                     <Button 
                       size="sm" 
                       className={`flex-1 bg-gradient-to-r ${project.gradient} text-white font-medium shadow-lg transition-all duration-200 hover:opacity-90 hover:shadow-xl`}
@@ -349,7 +388,17 @@ if (!mounted) {
                       Ver Demo
                     </Button>
                   )}
-                  {project.codeUrl ? (
+                  {project.status === 'development' ? (
+                    <Button 
+                      size="sm" 
+                      variant="outline" 
+                      disabled
+                      className="flex-1 border-gray-300 text-gray-400 cursor-not-allowed"
+                    >
+                      <Github className="h-4 w-4 mr-2" />
+                      Código
+                    </Button>
+                  ) : project.codeUrl ? (
                     <Button 
                       size="sm" 
                       variant="outline" 
